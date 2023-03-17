@@ -8,7 +8,7 @@ To install this application on your computer, follow these steps:
  4. Run the command npm install to install all the application dependencies.
  5. Start MongoDB on your computer if it is not already running.
  6. Run the command npm start in the terminal to start the application server.
- 7. Open your browser and navigate to http://localhost:3000.
+ 7. Open your browser and navigate to http://localhost:4000.
 # Usage
 * Upon first running the application, you will need to register an account. After successful registration, you will be redirected to the login page, where you can log in to your account.
 * Once logged in, the user is taken to the main page of the application, where all of their financial transactions are displayed. From here, the user can add new transactions, delete existing transactions, or edit them.
